@@ -8,8 +8,8 @@
     "checksum": "2d36820b264b93cc60450335865469dd9835d654f791d9d2531c07e2b6513419"
   },
   "THEOplayerSDK": {
-    "url": "https://cdn.theoplayer.com/build/sdk-apple/11.4.2/THEOplayerSDK.xcframework.zip",
-    "checksum": "503c0a9ebd4a14acf442817ed5314298f2b2482eadb07cccbcd7502c0f946f75"
+    "url": "https://cdn.theoplayer.com/build/sdk-apple/11.17.0/THEOplayerSDK.xcframework.zip",
+    "checksum": "159459df812149e65c9d9bfb8f0a154527987caecfbd69d93128c0fb9ec470ad"
   },
   "THEOplayerTHEOliveIntegration": {
     "url": "https://cdn.theoplayer.com/build/sdk-apple/11.4.2/THEOplayerTHEOliveIntegration.xcframework.zip",
