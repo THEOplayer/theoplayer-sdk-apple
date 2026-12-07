@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "THEOplayerGoogleCastIntegration",
-      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.0/THEOplayerGoogleCastIntegration.xcframework.zip",
-      checksum: "2d36820b264b93cc60450335865469dd9835d654f791d9d2531c07e2b6513419"
+      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.1/THEOplayerGoogleCastIntegration.xcframework.zip",
+      checksum: "02bc7efbbc67f3386f54e5f9c86c713230e7a30561306246866046b71e7343e7"
     ),
     .binaryTarget(
       name: "THEOplayerSDK",
