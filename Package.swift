@@ -37,8 +37,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "THEOplayerMillicastIntegration",
-      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.1/THEOplayerMillicastIntegration.xcframework.zip",
-      checksum: "134e2eaa7852c1ecdb991e3dbae4ad00d5944f6125d245543b5c920201f1baf9"
+      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.2/THEOplayerMillicastIntegration.xcframework.zip",
+      checksum: "37257e3e0b765285f407885b4db0580471f6afb73c2158bad334c881d4f21cb0"
     ),
     .binaryTarget(
       name: "THEOplayerTHEOadsIntegration",
