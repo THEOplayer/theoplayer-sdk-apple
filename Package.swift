@@ -42,8 +42,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "THEOplayerTHEOadsIntegration",
-      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.1/THEOplayerTHEOadsIntegration.xcframework.zip",
-      checksum: "c1b0e03a4fb39eaca55eb33e27dfb83437337681282eff328298e8ad55336a55"
+      url: "https://cdn.theoplayer.com/build/sdk-apple/11.17.2/THEOplayerTHEOadsIntegration.xcframework.zip",
+      checksum: "488e4a88db974412b72048eaa96274689ef48fed3c6ec1988d1eb77f31725119"
     ),
   ]
 )
